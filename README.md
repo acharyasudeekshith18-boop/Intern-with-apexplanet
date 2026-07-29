@@ -1,2 +1,2 @@
 # Intern-with-apexplanet
-Cybersecurity and Ethical haking learning 
+Cybersecurity & Ethical Hacking Learning Repository
